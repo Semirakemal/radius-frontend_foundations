@@ -20,7 +20,201 @@
             </ul>
         </nav>
         <main>
-            
+          <section>
+            <h2>visitor Registration</h2>
+            <p> please fill out the form below to register for your visit to harar</p>
+          </section>
+    <form action="/submit" method="post">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <p>
+                <label for="fullname">Full Name:</label>
+                <input
+                    type="text"
+                    id="fullname"
+                    name="fullname"
+                    minlength="3"
+                    maxlength="60"
+                    required>
+            </p>
+
+            <p>
+                <label for="email">Email Address:</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    required>
+            </p>
+
+            <p>
+                <label for="phone">Phone Number:</label>
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone">
+            </p>
+
+            <p>
+                <label for="username">Username:</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    pattern="[A-Za-z0-9]{4,16}"
+                    title="Enter 4 to 16 letters or numbers."
+                    required>
+            </p>
+
+            <p>
+                <label for="password">Password:</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    minlength="8"
+                    required>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Travel Information</legend>
+
+            <p>
+                <label for="visit-date">Planned Visit Date:</label>
+                <input
+                    type="date"
+                    id="visit-date"
+                    name="visit-date"
+                    min="2026-12-01"
+                    max="2027-12-31"
+                    required>
+            </p>
+
+            <p>
+                <label for="visitors">Number of Visitors:</label>
+                <input
+                    type="number"
+                    id="visitors"
+                    name="visitors"
+                    min="1"
+                    max="10"
+                    required>
+            </p>
+
+            <p>
+                <label for="tour">Choose a Tour:</label>
+                <select id="tour" name="tour" required>
+
+                    <option value="" selected disabled>
+                        Select a tour
+                    </option>
+
+                    <option value="historical">
+                        Historical Tour
+                    </option>
+
+                    <option value="cultural">
+                        Cultural Tour
+                    </option>
+
+                    <option value="architecture">
+                        Architecture Tour
+                    </option>
+
+                    <option value="full-day">
+                        Full-Day City Tour
+                    </option>
+
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferred Travel Experience</legend>
+
+            <p>How would you prefer to explore Harar?</p>
+
+            <input
+                type="radio"
+                id="guided"
+                name="experience"
+                value="guided"
+                required>
+            <label for="guided">Guided Tour</label>
+
+            <input
+                type="radio"
+                id="independent"
+                name="experience"
+                value="independent">
+            <label for="independent">Independent Visit</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+            <p>
+                <input
+                    type="checkbox"
+                    id="updates"
+                    name="updates"
+                    value="yes">
+                <label for="updates">
+                    I would like to receive travel updates.
+                </label>
+            </p>
+
+            <p>
+                <input
+                    type="checkbox"
+                    id="agreement"
+                    name="agreement"
+                    value="accepted"
+                    required>
+                <label for="agreement">
+                    I agree to the visitor registration terms.
+                </label>
+            </p>
+
+            <p>
+                <label for="message">
+                    Additional Message:
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    maxlength="300"></textarea>
+            </p>
+        </fieldset>
+
+        <button type="submit">Submit Registration</button>
+
+        <button type="reset">Reset Form</button>
+
+    </form>
+    
+</section>
+<section>
+    <h2>Search Harar Heritage Trails</h2>
+
+    <form action="register.html" method="get">
+
+        <label for="search">Search for an attraction:</label>
+
+        <input
+            type="text"
+            id="search"
+            name="query"
+            required>
+
+        <button type="submit">Search</button>
+
+    </form>
+</section>
         </main>
 <footer><p>&copy; 2026 Harar Heritage Trails. All rights reserved</p></footer>
         </body>
