@@ -1,0 +1,54 @@
+.hero{
+    height: 200px;
+    background-color: hsl(25, 35%, 25%);
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+.nav-link{
+    padding: 0.8em 1.2em;
+    font-size: 1rem;
+}
+
+.menu-card {
+    background-color: #fff8ef;
+    border: 2px solid rgb(139, 94, 60);
+    border-radius: 12px;
+    box-shadow: 0 4px 4px 4pxs rgba(0,0,0,0.15);
+    padding: 20px;
+
+}
+
+.menu-card h2{
+    font-size: 1.5rem;
+    color: #4b2e24;
+}
+
+.menu-card p{
+    font-size: 1rem;
+    color:black;
+}
+
+.avatar{
+    width: 80px;
+    height: 80px;
+    background-color: #c58b52;
+    border-radius: 50%;
+    margin: 10px auto;
+}
+
+.specials {
+    height: 120px;
+    border: 2px solid #8b5e3c;
+    overflow: auto;
+    padding: 10px;
+    background-color: #fff8ef;
+}
+
+.specials h2{
+    font-size: 1.2rem;
+}
