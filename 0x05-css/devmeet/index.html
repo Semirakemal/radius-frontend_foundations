@@ -1,11 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevMeet - Developer Conference</title>
-
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
 
@@ -20,6 +25,10 @@
         </header>
 
         <main class="page__main">
+            <section class="hero">
+                 <h1 class="hero__title">Welcome to DevMeet</h1>
+                  <p>Connect. Learn. Build Together.</p>
+            </section>
 
             <section id="about">
                 <h1>Welcome to DevMeet</h1>
@@ -33,21 +42,25 @@
                 <h2>Our Speakers</h2>
 
                 <article class="card">
+                    <div class="card__avatar"></div>
                     <h3 class="card__title">Sarah Johnson</h3>
                     <p>Frontend Developer specializing in React.</p>
                 </article>
 
                 <article class="card">
+                    <div class="card__avatar"></div>
                     <h3 class="card__title">David Smith</h3>
                     <p>Backend Developer specializing in Python.</p>
                 </article>
 
                 <article class="card">
+                    <div class="card__avatar"></div>
                     <h3 class="card__title">Mary Wilson</h3>
                     <p>UI/UX Designer and creative problem solver.</p>
                 </article>
 
                 <article class="card">
+                    <div class="card__avatar"></div>
                     <h3 class="card__title">Ahmed Ali</h3>
                     <p>Cybersecurity and network security expert.</p>
                 </article>
@@ -55,7 +68,9 @@
             </section>
 
             <section id="schedule">
+                
                 <h2>Event Schedule</h2>
+                <div class="schedule-wrap">
 
                 <table class="schedule">
                     <caption>DevMeet Event Schedule</caption>
@@ -94,6 +109,7 @@
                         </tr>
                     </tbody>
                 </table>
+                </div>
             </section>
 
         </main>

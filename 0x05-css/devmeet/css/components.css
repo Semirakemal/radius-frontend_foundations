@@ -1,0 +1,140 @@
+.nav {
+    background-color: var(--color-primary);
+    padding: var(--space-md);
+}
+
+.nav__link {
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+
+.hero {
+    height: 240px;
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-position: center;
+    background-color: var(--color-primary);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    text-align: center;
+}
+
+.hero__title {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+.card {
+    background-color: white;
+    padding: var(--space-lg);
+    margin: var(--space-md) 0;
+
+    border: 1px solid #ddd;
+    border-radius: var(--radius-md);
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card__title {
+    color: var(--color-primary);
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+
+.card__avatar {
+    width: 64px;
+    height: 64px;
+
+    border-radius: 50%;
+    background-color: var(--color-accent);
+
+    margin-bottom: var(--space-md);
+}
+
+
+.schedule-wrap {
+    height: 200px;
+    overflow: auto;
+
+    border: 1px solid var(--color-primary);
+}
+
+.schedule {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.schedule th,
+.schedule td {
+    padding: var(--space-md);
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.schedule th {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+
+.form {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: var(--space-lg);
+}
+
+.form label {
+    display: block;
+    margin-bottom: var(--space-sm);
+}
+
+.form input,
+.form select {
+    display: block;
+    width: 100%;
+
+    padding: var(--space-md);
+    margin-bottom: var(--space-md);
+
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+
+.button {
+    background-color: var(--color-accent);
+    color: white;
+
+    padding: var(--space-md) var(--space-lg);
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    font-size: 1em;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+.page__footer {
+    background-color: var(--color-primary);
+    color: white;
+
+    padding: var(--space-lg);
+    text-align: center;
+}
